@@ -1,0 +1,26 @@
+name: xenium-dcm-ihd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10.12
+  - jupyter
+  - ipykernel
+  - pip
+  - pip:
+      - scanpy==1.11.5
+      - anndata==0.11.4
+      - numpy==1.26.4
+      - pandas==2.3.3
+      - scipy==1.15.3
+      - igraph==1.0.0
+      - python-igraph==1.0.0
+      - leidenalg==0.11.0
+      - statsmodels==0.14.6
+      - openpyxl==3.1.5
+      - matplotlib==3.10.8
+      - seaborn==0.13.2
+      - scikit-learn==1.7.2
+      - umap-learn==0.5.12
+      - numba==0.65.0
+      - h5py==3.16.0
+      - git+https://github.com/prabhakarlab/Banksy_py.git@43e2d692db6705c0195039764194473912e4cfc2

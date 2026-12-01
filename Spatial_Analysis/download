@@ -1,0 +1,11 @@
+# Source and intermediate data: do not commit
+*.csv
+*.h5ad
+*.xlsx
+*.xls
+*.zarr/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
